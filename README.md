@@ -8,6 +8,8 @@ helm - helm charts
 kustomize - kustomize layers for base and overlays for dev,prod
 Rule - change this repo to change the cluster
 
+
+```
 .
 ├── applications
 │   └── nginx
@@ -23,5 +25,7 @@ Rule - change this repo to change the cluster
 │       └── prod
 │           └── .gitkeep
 └── README.md
+```
+
 
 9 directories, 5 files
