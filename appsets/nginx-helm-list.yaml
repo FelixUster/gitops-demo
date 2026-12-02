@@ -10,9 +10,9 @@ spec:
         - list:
             elements:
                 - cluster: in-cluster
-                  replicas: "1"
+                  replicas: "4"
                 - cluster: staging
-                  replicas: "2"
+                  replicas: "3"
     template:
         metadata:
             name: 'helm-{{.cluster}}'
@@ -29,7 +29,7 @@ spec:
                         - values-dev.yaml
                     parameters:
                         - name: replicaCount
-                        value: '{{.replicas}}'
+                          value: '{{.replicas}}'
             destination:
                 name: '{{.cluster}}'
                 namespace: nginx-appset
