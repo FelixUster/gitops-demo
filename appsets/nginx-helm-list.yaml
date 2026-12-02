@@ -28,7 +28,7 @@ spec:
                     valueFiles:
                         - values-dev.yaml
                     parameters:
-                        - name: replicaCount
+                        - name: replicas
                           value: '{{.replicas}}'
             destination:
                 name: '{{.cluster}}'
