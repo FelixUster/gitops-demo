@@ -6,4 +6,4 @@ resources:
 images:
   - name: hello-gitops
     newName: ghcr.io/felixuster/hello-gitops
-    newTag: initial            # replaced by the pipeline
+    newTag: sha-28df301
