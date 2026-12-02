@@ -6,4 +6,4 @@ resources:
 images:
   - name: hello-gitops
     newName: ghcr.io/felixuster/hello-gitops
-    newTag: sha-28df301
+    newTag: sha-9f932c3
