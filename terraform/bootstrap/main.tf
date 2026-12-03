@@ -48,5 +48,5 @@ resource "kubernetes_manifest" "team_app" {
       }
     }
   }
-  depends_on = [kubernetes_resource_quota_v1.team]   # destroy: app first, then namespace
+  depends_on = [kubernetes_resource_quota_v1.team] # destroy: app first, then namespace
 }
